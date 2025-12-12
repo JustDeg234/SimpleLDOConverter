@@ -1,0 +1,22 @@
+# Altium auto-generated folders
+__Previews/
+History/
+Project Logs*/
+Project Outputs*/
+
+# Temporary and generated files
+*Cache*
+*.Dat
+*.Log
+*.Tmp
+*.Zip
+
+# CAM and output artifacts (optional — keep if you want to publish fab files)
+*.Cam
+
+# Simulation junk
+Simulation/
+
+# Windows junk
+Thumbs.db
+.DS_Store
